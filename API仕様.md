@@ -1,11 +1,11 @@
-* InitTimeAtk API
+* **InitTimeAtk API**
   - アドレス：`/jaxrs/rest/InitTimeAtk`
   - HTTPメソッド：POST
   - 入力JSON：
     `{ “userId” : “ユーザのID” }`
   - 出力JSON：
     `{ “latLon” : “35.000000,135.0000000” , “theme” : “あ” , “wordNum” : 30 }`
-* JudgeAnswer API
+* **JudgeAnswer API**
   - アドレス：`/jaxrs/rest/JudgeAnswer`
   - HTTPメソッド：POST
   - 入力JSON：
