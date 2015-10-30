@@ -7,6 +7,12 @@
   6. cmd上で「c:\pbl\apache-maven-3.3.3\bin\mvn glassfish:deploy」を実行(2回目以降はdeploy⇒redeploy)
   7. 各APIを利用可能になる
 
+* **mongoDBの初期化方法**
+  1. mongoDBを起動
+  2. citytoriプロジェクト内の「src/main/java」→「moe.lisp.jaxrswebapp.controller」→「DBInitializer.java」を開く
+  3. 「controller.initializeAll();」のみコメントアウトを外れていることを確認する。
+  4. 「DBInitializer.java」を実行する。
+
 * **InitTimeAtk API**
   - アドレス：`/jaxrs/rest/InitTimeAtk`
   - HTTPメソッド：POST
