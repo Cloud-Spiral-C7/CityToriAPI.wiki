@@ -5,7 +5,6 @@
     `{ “userId” : “ユーザのID” }`
   - 出力JSON：
     `{ “latLon” : “35.000000,135.0000000” , “theme” : “あ” , “wordNum” : 30 }`
-
 * JudgeAnswer API
   - アドレス：`/jaxrs/rest/JudgeAnswer`
   - HTTPメソッド：POST
