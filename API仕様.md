@@ -19,9 +19,9 @@
 
 * `GET /api/rooms/initialValue`
   - 概要: ゲーム開始時の各種初期値を取得
-　- リクエスト:
+  - リクエスト:
     - `userId`: ユーザID
-　- レスポンス:
+  - レスポンス:
     - `latLon`: ゲームエリアの中心経緯度
     - `theme`: 最初のお題
     - `wordNum`:目標回答数
