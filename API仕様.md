@@ -1,3 +1,6 @@
+* **ローカルでのパス**
+  `http://localhost:8080/citytori`
+
 * `POST /api/sessions`
   - 概要: セッションを作成
   - リクエスト:
