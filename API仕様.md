@@ -17,6 +17,7 @@
 
   ~~7. 各APIを利用可能になる~~
 
+
 * **mongoDBの初期化方法**
   1. mongoDBを起動
 
@@ -26,6 +27,7 @@
   2. apisプロジェクト内の「src」→「jp.kobe_u.cspiral.controller」→「DBInitializer.java」を開く
   3. 「controller.initializeAll();」のみコメントアウトを外れていることを確認する。
   4. 「DBInitializer.java」を実行する。
+
 
 * **各種API**
 * `POST /api/sessions`
