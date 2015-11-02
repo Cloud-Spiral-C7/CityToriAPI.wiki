@@ -6,7 +6,7 @@
   - 概要: セッションを作成
   - リクエスト:
     - `name`: ユーザ名
-  - レスポンス: Object
+  - レスポンス:
     - `userId`: セッションとして使用するユーザID
 
 * `POST /api/rooms/answers`
