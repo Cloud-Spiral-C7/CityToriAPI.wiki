@@ -1,4 +1,7 @@
 * **ローカル環境でAPIを実行する前の準備**
+  1. apachを起動する
+  2. tomcatを起動する
+  3. apisプロジェクトの「build.xml」を右クリックし、「実行」→「Antビルド」をクリックする
 
   ~~1. mongoDBを起動する~~
 
@@ -16,25 +19,39 @@
 
 * **mongoDBの初期化方法**
   1. mongoDBを起動
-  2. citytoriプロジェクト内の「src/main/java」→「moe.lisp.jaxrswebapp.controller」→「DBInitializer.java」を開く
+
+
+  ~~2. citytoriプロジェクト内の「src/main/java」→「moe.lisp.jaxrswebapp.controller」→「DBInitializer.java」を開く~~
+
+  2. apisプロジェクト内の「src」→「jp.kobe_u.cspiral.controller」→「DBInitializer.java」を開く
   3. 「controller.initializeAll();」のみコメントアウトを外れていることを確認する。
   4. 「DBInitializer.java」を実行する。
 
-* **InitTimeAtk API**
-  - アドレス：`/jaxrs/rest/InitTimeAtk`
-  - HTTPメソッド：POST
-  - 入力JSON：
-    `{ “userId” : “ユーザのID” }`
-  - 出力JSON：
-    `{ “latLon” : “35.000000,135.0000000” , “theme” : “あ” , “wordNum” : 30 }`
-* **JudgeAnswer API**
-  - アドレス：`/jaxrs/rest/JudgeAnswer`
-  - HTTPメソッド：POST
-  - 入力JSON：
-    ` { “userId” : “ユーザのID” , “locationName” : “地名” , “phonetic” : “地名の読み” }`
-  - 出力JSON：
-    `{ “judgeFlag” : “OK or Finish or NG:Current or NG:New” }`
-    - OK⇒しりとりできている
-    - Finish⇒しりとり目標数に到達
-    - NG:Current⇒しりとりする文字が間違っている
-    - NG:New⇒既出単語
+* **各種API**
+* `POST /api/sessions`
+  - 概要: セッションを作成
+  - リクエスト:
+    - `name`: ユーザ名
+  - レスポンス: Object
+    - `userId`: セッションとして使用するユーザID
+
+* `POST /api/rooms/answers`
+  - 概要: ルームに対して回答を送信する
+  - リクエスト:
+    - `locationName`: 地名
+    - `phonetic`: 地名の読み (ひらがな)
+    - `userId`: ユーザID
+  - レスポンス:
+    - `nextStartWith`: 次に応えるべき単語の頭の文字 (お題)
+    - `result`: 回答結果
+    - `locationName`:回答した地名
+    - `phonetic`:回答した地名の読み(ひらがな)
+
+* `GET /api/rooms/initialValue`
+  - 概要: ゲーム開始時の各種初期値を取得
+　- リクエスト:
+    - `userId`: ユーザID
+　- レスポンス
+    - `latLon`: ゲームエリアの中心経緯度
+    - `theme`: 最初のお題
+    - `wordNum`:目標回答数
