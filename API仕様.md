@@ -9,6 +9,17 @@
   - レスポンス:
     - `userId`: セッションとして使用するユーザID
 
+* `POST /api/rooms`
+  - 概要: 新しいルームを作る
+  - リクエスト:
+    - `userId`: ユーザID
+    - `name`: ルーム名
+    - `gameMode`: ゲームモード
+    - `wordNum`: 目標数
+    - `limitTime`: 制限時間
+  - レスポンス:
+    - `id`: ルーム名
+
 * `POST /api/rooms/{id}/answers`
   - 概要: ルームに対して回答を送信する
   - パラメータ:
