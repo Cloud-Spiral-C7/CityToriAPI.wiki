@@ -9,8 +9,10 @@
   - レスポンス:
     - `userId`: セッションとして使用するユーザID
 
-* `POST /api/rooms/answers`
+* `POST /api/rooms/{id}/answers`
   - 概要: ルームに対して回答を送信する
+  - パラメータ:
+    - `id`:ルームID
   - リクエスト:
     - `locationName`: 地名
     - `phonetic`: 地名の読み (ひらがな)
@@ -21,10 +23,10 @@
     - `locationName`:回答した地名
     - `phonetic`:回答した地名の読み(ひらがな)
 
-* `GET /api/rooms/initialValue`
+* `GET /api/rooms/{id}/initialValue`
   - 概要: ゲーム開始時の各種初期値を取得
-  - リクエスト:
-    - `userId`: ユーザID
+  - パラメータ:
+    - `id`: ルームID
   - レスポンス:
     - `latLon`: ゲームエリアの中心経緯度
     - `theme`: 最初のお題
