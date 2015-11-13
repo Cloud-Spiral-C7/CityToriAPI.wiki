@@ -42,3 +42,18 @@
     - `latLon`: ゲームエリアの中心経緯度
     - `theme`: 最初のお題
     - `wordNum`:目標回答数
+
+* `GET /api/rooms/{id}/close`
+  - 概要: 対応するルームIDのゲームを終了する
+  - パラメータ:
+    - `id`:ルームID
+
+* `GET /api/ranks?userId=hoguhogu&roomId=hogehoge&resultTime=fugefuge`
+  - 概要: 対応するゲームモードのランキングを取得
+  - パラメータ:
+    - `userId`: ユーザID
+    - `roomId`: ルームID
+    - `resultTime`: 結果タイム
+  - レスポンス:
+    - `userName`: ユーザ名
+    - `ranking`: name:ユーザ名 , score : スコアの配列
