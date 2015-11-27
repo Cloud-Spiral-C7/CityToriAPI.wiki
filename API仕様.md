@@ -49,12 +49,15 @@
   - パラメータ:
     - `id`:ルームID
 
-* `GET /api/ranks?userId=hoguhogu&roomId=hogehoge&resultTime=fugefuge`
+* `GET /api/ranks?userId=hoguhogu&roomId=hogehoge&resultTime=fugefuge&rankCount=foofoo`
   - 概要: 対応するゲームモードのランキングを取得
   - パラメータ:
     - `userId`: ユーザID
     - `roomId`: ルームID
     - `resultTime`: 結果タイム
+    - `rankCount`: 取得するランキングの個数(int)
+
+
   - レスポンス:
     - `userName`: ユーザ名
     - `ranking`: name:ユーザ名 , score : スコアの配列
