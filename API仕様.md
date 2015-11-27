@@ -7,7 +7,7 @@
   - リクエスト:
     - `name`: ユーザ名
   - レスポンス:
-    - `status`: ユーザ登録が成功すれば "OK"、既に同名のユーザ名が居れば "Already"
+    - `status`: ユーザ登録成功："OK"、既に同名のユーザ名が存在：Already
     - `userId`: セッションとして使用するユーザID
 
 * `POST /api/rooms`
